@@ -1,594 +1,226 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Roya Ghavami Adel</title>
-
-  <!-- favicon -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
-
-  <!-- custom css link -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Roya Ghavami Adel’s portfolio in full-stack development, systems integration, and academic software projects.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Roya Ghavami Adel | Software Engineer</title>
   <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!-- google font link -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="./assets/js/script.js" defer></script>
 </head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<body>
-  <main>
-    <!-- SIDEBAR -->
-    <aside class="sidebar" data-sidebar>
-      <div class="sidebar-info">
-        <figure class="avatar-box">
-          <img src="./assets/images/me.jpg" alt="Roya Ghavami Adel" width="80">
-        </figure>
-      <div class="info-content">
-        <h1 class="name" title="Roya Ghavami Adel">
-          Roya<br>Ghavami Adel
-        </h1>
-        <p class="title">Software Engineer & Researcher</p>
-      </div>
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-      </div>
-
-      <div class="sidebar-info_more">
-        <div class="separator"></div>
-        <ul class="contacts-list">
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-              <a href="mailto:royaghavamiadel@gmail.com" class="contact-link">royaghavamiadel@gmail.com</a>
-            </div>
-          </li>
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-              <a href="tel:+989360176192" class="contact-link">+98 9360176192</a>
-            </div>
-          </li>
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-              <time datetime="2000-12-27">December 27, 2000</time>
-            </div>
-          </li>
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-              <address>Tehran, Iran</address>
-            </div>
-          </li>
-        </ul>
-                <section class="download-resume">
-          <a href="./assets/files/Roya_Ghavami_Adel_Resume.pdf" download class="btn-download">
-            <ion-icon name="download-outline"></ion-icon>
-            Download Resume
-          </a>
-</section>
-        <div class="separator"></div>
-      </div>
-    </aside>
-
-    <!-- MAIN CONTENT -->
-    <div class="main-content">
-      <!-- NAVBAR -->
-      <nav class="navbar">
-        <ul class="navbar-list">
-          <li class="navbar-item"><button class="navbar-link active" data-nav-link>About</button></li>
-          <li class="navbar-item"><button class="navbar-link" data-nav-link>Resume</button></li>
-          <li class="navbar-item"><button class="navbar-link" data-nav-link>Portfolio</button></li>
-          <li class="navbar-item"><button class="navbar-link" data-nav-link>Contact</button></li>
-        </ul>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Roya Ghavami Adel, home"><span aria-hidden="true">[</span> RGA <span aria-hidden="true">]</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#research">Research</a>
+        <a href="#background">Background</a>
+        <a href="#contact">Contact</a>
       </nav>
-
-      <!-- ABOUT -->
-      <article class="about active" data-page="about">
-        <header>
-          <h2 class="h2 article-title">About Me</h2>
-        </header>
-        <section class="about-text">
-            <p>
-            I hold a Bachelor of Science in <strong>Computer Engineering</strong> from 
-            <strong>Sharif University of Technology</strong>. My academic training spans algorithms, 
-            distributed systems, and secure software engineering. I complement this with industry 
-            experience in large-scale web applications, backend infrastructures, and system integration.
-            </p>
-
-            <p>
-            My research interests include <strong>software security</strong>, 
-            <strong>distributed systems</strong>, and <strong>scalable architectures</strong>. 
-            I am particularly interested in exploring fault-tolerant message-driven systems, 
-            secure protocols for decentralized networks, and optimization techniques for high-performance computing. 
-            </p>
-        </section>
-        <section class="motivation">
-        <h3 class="h3 service-title">Motivation</h3>
-        <p class="about-text">
-          I am seeking a Master's/PhD program to deepen my knowledge in software engineering, cybersecurity, and distributed systems. 
-          I am passionate about developing scalable, secure, and high-performance software solutions. 
-          Studying internationally will provide access to advanced resources, diverse perspectives, and collaborative research opportunities 
-          that I aim to leverage to grow as a software engineer and problem solver.
-        </p>
-      </section>
-
-
-        <!-- SERVICES -->
-        <section class="service">
-          <h3 class="h3 service-title">What I'm Doing</h3>
-          <ul class="service-list">
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg" alt="design icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web Development</h4>
-                <p class="service-item-text">
-                  Developing scalable and high-performance web applications using modern frameworks like Vue.js and Next.js.
-                </p>
-              </div>
-            </li>
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Backend Development</h4>
-                <p class="service-item-text">
-                  Building backend services and APIs using Node.js, NestJS, with integrations via RabbitMQ and gRPC.
-                </p>
-              </div>
-            </li>
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">System Integration</h4>
-                <p class="service-item-text">
-                  Implementing robust system integrations and message-driven architectures for real-time applications.
-                </p>
-              </div>
-            </li>
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Problem Solving</h4>
-                <p class="service-item-text">
-                  Analyzing and solving complex software challenges efficiently and effectively.
-                </p>
-              </div>
-            </li>
-          </ul>
-        </section>
-      </article>
-
-      <!-- RESUME -->
-      <article class="resume" data-page="resume">
-
-
-      <header>
-        <h2 class="h2 article-title">Resume</h2>
-      </header>
-
-      <!-- EDUCATION -->
-      <section class="timeline">
-        <div class="title-wrapper">
-          <div class="icon-box">
-            <ion-icon name="book-outline"></ion-icon>
-          </div>
-          <h3 class="h3">Education</h3>
-        </div>
-        <ol class="timeline-list">
-          <li class="timeline-item">
-            <h4 class="h4 timeline-item-title">Sharif University of Technology</h4>
-            <span>2019 — 2024</span>
-            <p class="timeline-text">
-              Bachelor of Computer Engineering, GPA: 16.42/20 (~3.41/4.0)
-            </p>
-          <ul class="timeline-sublist">
-            <li>
-              Thesis: Design and Implementation of a Wallet for Interacting with the Central Bank Digital Currency System OpenCBDC 
-          </ul>
-
-          </li>
-          <li class="timeline-item">
-            <h4 class="h4 timeline-item-title">National Organization for Development of Exceptional Talents (SAMPAD)</h4>
-            <span>2016 — 2019</span>
-            <p class="timeline-text">
-              High School Diploma in Mathematics and Physics, GPA: 19.2/20 (4/4)
-            </p>
-          </li>
-        </ol>
-      </section>
-
-      <!-- RESEARCH EXPERIENCE -->
-<section class="timeline">
-  <div class="title-wrapper">
-    <div class="icon-box">
-      <ion-icon name="flask-outline"></ion-icon>
+      <a class="header-cv" href="./assets/files/Roya_Ghavami_Adel_CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
     </div>
-    <h3 class="h3">Research Experience</h3>
-  </div>
-  <ol class="timeline-list">
-    <li class="">
-      <h4 class="h4 timeline-item-title">Undergraduate Thesis — Sharif University of Technology</h4>
-      <span>2023 — 2024</span>
-      <p class="timeline-text">
-        <strong>Design and Implementation of a Wallet for Interacting with the Central Bank Digital Currency System OpenCBDC</strong><br>
-        With the rapid advancement of technology and the expansion of the digital era, this project focused on designing and implementing a non-custodial wallet for interacting with the Central Bank Digital Currency (CBDC) system. The work involved enabling coin minting within the wallet, exploring secure UI/UX, private key generation and management, user authorization, passphrase recovery, and addressing challenges for building a high-throughput, low-latency, and resilient digital currency wallet.
-      </p>
-    </li>
-  </ol>
-</section>
+  </header>
 
-
-      <!-- EXPERIENCE -->
-    <section class="timeline">
-      <div class="title-wrapper">
-        <div class="icon-box">
-          <ion-icon name="briefcase-outline"></ion-icon>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Full-stack software engineer</p>
+          <h1 id="hero-title">Roya Ghavami Adel</h1>
+          <p class="hero-lead">I build software that keeps orders, reservations, and the teams behind them moving.</p>
+          <p class="hero-description">At TapsiFood, I owned the service that sent order updates to restaurant systems. At Jabama, I led development of tools for reservations, contracts, and hosts. For my thesis at Sharif, I built an OpenCBDC wallet to explore how users can manage their own keys and recover access.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore industry work <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#research">Explore academic work <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
-        <h3 class="h3">Experience</h3>
+
+        <figure class="profile">
+          <div class="profile-image">
+            <img src="./assets/images/roya-ghavami-portrait2.png" alt="Portrait of Roya Ghavami Adel" width="960" height="960" fetchpriority="high">
+          </div>
+          <figcaption>
+            <span class="profile-degree">Computer Engineering</span>
+            <span>Sharif University of Technology <span aria-hidden="true">/</span> 2024</span>
+          </figcaption>
+        </figure>
       </div>
-      <ol class="timeline-list">
-
-        <li class="timeline-item">
-          <h4 class="h4 timeline-item-title">TapsiFood — Food Delivery Platform</h4>
-          <span>May 2024 — Present</span>
-          
-          <!-- POS-Bridge -->
-          <ul class="timeline-sublist">
-            <li><strong>POS-Bridge — External Order Integration Service</strong>
-              <ul>
-                <li>Took full ownership of a <strong>NestJS</strong>-based microservice that connects internal services with diverse third-party POS systems, including <strong>Satrap</strong> and <strong>Ronagh</strong>.</li>
-                <li>Designed and implemented robust, event-driven APIs triggered by internal events (e.g., order creation, status changes) to reliably notify external vendor systems.</li>
-                <li>Ensured data consistency and fault tolerance across systems using <strong>RabbitMQ</strong>, <strong>gRPC</strong>, and <strong>Redis</strong>; optimized for high-throughput, durable message delivery.</li>
-                <li>Collaborated cross-functionally with backend, frontend, and business teams to align on API contracts, workflows, and SLAs.</li>
-              </ul>
-            </li>
-
-            <!-- Vendor Panel -->
-            <li><strong>Vendor Panel — Supplier-Facing Web Application</strong>
-              <ul>
-                <li>Contributed to the full rewrite of the order management application from scratch, delivering core features such as vendor discounts, rate and review, contract workflows, and a supply module intended to evolve into a standalone business line.</li>
-                <li>Built scalable, maintainable UIs using <strong>Vue 3</strong> and <strong>Vue Query</strong>, applying composable architecture and a clean separation of concerns between data and presentation layers.</li>
-                <li>Implemented and fine-tuned multiple rendering strategies—<strong>SSG</strong>, <strong>SSR</strong>, and <strong>CSR</strong>; notably shipped a highly optimized <strong>SSG landing page</strong> to enhance performance and SEO.</li>
-                <li>Prioritized performance and developer experience through reusable components, isolated state management, and minimal side effects.</li>
-              </ul>
-            </li>
-
-            <li><strong>Tech Stack:</strong> Vue 3, Vue Query, TypeScript, Tailwind CSS, NestJS, MySQL, RabbitMQ, Redis</li>
-          </ul>
-        </li>
-
-        <li class="timeline-item">
-          <h4 class="h4 timeline-item-title">Jabama — Accommodation Reservation Platform</h4>
-        <span>May 2023 — May 2024</span>
-
-        <ul class="timeline-sublist">
-          <!-- Backoffice System -->
-          <li><strong>Backoffice System — Internal Platform Development</strong>
-            <ul>
-              <li>Led development of the platform’s entire backoffice system, enhancing operational workflows for a user base exceeding 2.3 million.</li>
-              <li>Designed and implemented core modules including contract management, reservation flow, and host management.</li>
-            </ul>
-          </li>
-
-          <!-- Customer-Support Chat -->
-          <li><strong>Customer-Support Chat — Real-time Communication Tool</strong>
-            <ul>
-              <li>Built a real-time chat system to streamline communication between support agents and customers, reducing resolution time.</li>
-            </ul>
-          </li>
-
-          <!-- Host Experience -->
-          <li><strong>Host Experience — User-Facing Features</strong>
-            <ul>
-              <li>Delivered features such as host profile management and dashboard UX improvements to enhance the user experience.</li>
-            </ul>
-          </li>
-
-          <li><strong>Tech Stack:</strong> Vue.js, TypeScript, Tailwind CSS, REST APIs</li>
-        </ul>
-      </li>
-
-
-
-      </ol>
     </section>
 
-    <!-- TEACHING EXPERIENCE -->
-<section class="timeline">
-  <div class="title-wrapper">
-    <div class="icon-box">
-      <ion-icon name="school-outline"></ion-icon>
-    </div>
-    <h3 class="h3">Teaching Experience</h3>
-  </div>
-  <ol class="timeline-list">
-
-    <li class="timeline-item">
-      <h4 class="h4 timeline-item-title">Teaching Assistant, Natural Language Processing</h4>
-      <span>Fall 2024</span>
-      <p>Dr. Mahdieh Soleymani Baghshah — Sharif University of Technology</p>
-      <ul class="timeline-sublist">
-        <li>Assisted in designing, reviewing, and correcting assignments.</li>
-        <li>Helped design and grade exams and final projects.</li>
-      </ul>
-    </li>
-
-    <li class="timeline-item">
-      <h4 class="h4 timeline-item-title">Teaching Assistant, Natural Language Processing</h4>
-      <span>Spring 2023 — Spring 2024</span>
-      <p>Dr. Hamid Beigy — Sharif University of Technology</p>
-      <ul class="timeline-sublist">
-        <li>Assisted in assignments and project design.</li>
-        <li>Participated in grading exams and final projects.</li>
-      </ul>
-    </li>
-
-    <li class="timeline-item">
-      <h4 class="h4 timeline-item-title">Teaching Assistant, Database Design</h4>
-      <span>Fall 2023</span>
-      <p>Dr. Fatemeh Baharifard — Sharif University of Technology</p>
-      <ul class="timeline-sublist">
-        <li>Designed and reviewed assignments and the final project.</li>
-      </ul>
-    </li>
-
-    <li class="timeline-item">
-      <h4 class="h4 timeline-item-title">Teaching Assistant, Numeric Calculations</h4>
-      <span>Fall 2023</span>
-      <p>Dr. Fatemeh Baharifard — Sharif University of Technology</p>
-      <ul class="timeline-sublist">
-        <li>Assisted in designing and grading assignments.</li>
-      </ul>
-    </li>
-
-  </ol>
-</section>
-
-
-<!-- LANGUAGES / CERTIFICATIONS -->
-<section class="timeline">
-  <div class="title-wrapper">
-    <div class="icon-box">
-      <ion-icon name="language-outline"></ion-icon>
-    </div>
-    <h3 class="h3">Languages & Certifications</h3>
-  </div>
-  <ul class="timeline-list">
-    <li class="timeline-item">
-      <strong>English — TOEFL Score: 92</strong> 
-    </li>
-  </ul>
-</section>
-
-
-
-      <!-- SKILLS -->
-      <section class="skill">
-        <h3 class="h3 skills-title">My Skills</h3>
-<ul class="skills-list content-card">
-  <li class="skills-item">
-    <div class="title-wrapper">
-      <h5 class="h5">Algorithms & Data Structures</h5>
-      <data value="90">90%</data>
-    </div>
-    <div class="skill-progress-bg">
-      <div class="skill-progress-fill" style="width: 90%;"></div>
-    </div>
-  </li>
-
-  <li class="skills-item">
-    <div class="title-wrapper">
-      <h5 class="h5">Distributed Systems & Cloud Computing</h5>
-      <data value="85">85%</data>
-    </div>
-    <div class="skill-progress-bg">
-      <div class="skill-progress-fill" style="width: 85%;"></div>
-    </div>
-  </li>
-
-  <li class="skills-item">
-    <div class="title-wrapper">
-      <h5 class="h5">Software Security & Cryptography</h5>
-      <data value="80">80%</data>
-    </div>
-    <div class="skill-progress-bg">
-      <div class="skill-progress-fill" style="width: 80%;"></div>
-    </div>
-  </li>
-
-  <li class="skills-item">
-    <div class="title-wrapper">
-      <h5 class="h5">Programming: JavaScript, TypeScript, Python, C++</h5>
-      <data value="85">85%</data>
-    </div>
-    <div class="skill-progress-bg">
-      <div class="skill-progress-fill" style="width: 85%;"></div>
-    </div>
-  </li>
-
-  <li class="skills-item">
-    <div class="title-wrapper">
-      <h5 class="h5">Frameworks: Vue.js, React, NestJS</h5>
-      <data value="80">80%</data>
-    </div>
-    <div class="skill-progress-bg">
-      <div class="skill-progress-fill" style="width: 80%;"></div>
-    </div>
-  </li>
-
-  <li class="skills-item">
-    <div class="title-wrapper">
-      <h5 class="h5">Research Tools: LaTeX, Git, MATLAB</h5>
-      <data value="75">75%</data>
-    </div>
-    <div class="skill-progress-bg">
-      <div class="skill-progress-fill" style="width: 75%;"></div>
-    </div>
-  </li>
-</ul>
-
-      </section>
-      </article>
-
-      <!-- PORTFOLIO -->
-    <article class="portfolio" data-page="portfolio">
-
-      <header>
-        <h2 class="h2 article-title">Portfolio</h2>
-      </header>
-
-      <!-- Portfolio: TapsiFood -->
-        <section class="portfolio-project">
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="apps-outline"></ion-icon>
-            </div>
-            <h3 class="h3">
-              TapsiFood — Vendor Panel
-              <a href="https://tapsifood.example.com" target="_blank" class="project-link">
-                <ion-icon name="link-outline"></ion-icon>
-              </a>
-            </h3>
-          </div>
-
-          <p class="project-description">
-            Designed and implemented the vendor panel for TapsiFood, enabling restaurant owners to manage
-            menus, track orders in real time, and configure delivery operations. In addition to frontend
-            development with Vue.js and TypeScript, I contributed to a backend service that exposed APIs to
-            external partner companies, extending TapsiFood’s ecosystem and ensuring smooth B2B integration.
-          </p>
-
-          <div class="carousel" data-carousel>
-            <div class="carousel-track">
-              <div class="carousel-slide"><img src="./assets/images/ta1.png" alt="TapsiFood UI 1"></div>
-              <div class="carousel-slide"><img src="./assets/images/ta2.png" alt="TapsiFood UI 2"></div>
-              <div class="carousel-slide"><img src="./assets/images/ta3.png" alt="TapsiFood UI 3"></div>
-              <div class="carousel-slide"><img src="./assets/images/ta4.png" alt="TapsiFood UI 4"></div>
-              <div class="carousel-slide"><img src="./assets/images/ta5.png" alt="TapsiFood UI 5"></div>
-            </div>
-            <button class="carousel-btn prev">&#10094;</button>
-            <button class="carousel-btn next">&#10095;</button>
-          </div>
-        </section>
-
-        <!-- Portfolio: Jabama -->
-        <section class="portfolio-project">
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="business-outline"></ion-icon>
-            </div>
-            <h3 class="h3">
-              Jabama — Backoffice System
-              <a href="https://jabama.example.com" target="_blank" class="project-link">
-                <ion-icon name="link-outline"></ion-icon>
-              </a>
-            </h3>
-          </div>
-
-          <p class="project-description">
-            Developed the internal backoffice platform at Jabama for managing accommodations, reservations,
-            and vendor relations. A key feature I implemented was the <strong>integrated chat system</strong>
-            that allowed direct communication between users and support staff inside the backoffice, greatly
-            improving operational efficiency. Focused on Vue.js and TypeScript development with optimized
-            workflows for high-volume travel operations.
-          </p>
-
-          <div class="carousel" data-carousel>
-            <div class="carousel-track">
-              <div class="carousel-slide"><img src="./assets/images/ja.png" alt="Jabama UI 0"></div>
-              <div class="carousel-slide"><img src="./assets/images/ja1.png" alt="Jabama UI 1"></div>
-              <div class="carousel-slide"><img src="./assets/images/ja2.png" alt="Jabama UI 2"></div>
-              <div class="carousel-slide"><img src="./assets/images/ja3.png" alt="Jabama UI 3"></div>
-              <div class="carousel-slide"><img src="./assets/images/ja4.png" alt="Jabama UI 4"></div>
-            </div>
-            <button class="carousel-btn prev">&#10094;</button>
-            <button class="carousel-btn next">&#10095;</button>
-          </div>
-        </section>
-
-
-
-    </article>
-    
-
-
-
-      <!-- CONTACT -->
-      <article class="contact" data-page="contact">
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="contact-info">
-          <ul class="contacts-list">
-            <li class="contact-item">
-              <div class="icon-box">
-                <ion-icon name="mail-outline"></ion-icon>
-              </div>
-              <div class="contact-info-text">
-                <p class="contact-title">Email</p>
-                <a href="mailto:royaghavamiadel@gmail.com" class="contact-link">royaghavamiadel@gmail.com</a>
-              </div>
-            </li>
-
-            <li class="contact-item">
-              <div class="icon-box">
-                <ion-icon name="call-outline"></ion-icon>
-              </div>
-              <div class="contact-info-text">
-                <p class="contact-title">Phone</p>
-                <a href="tel:+989360176192" class="contact-link">+98 936 017 6192</a>
-              </div>
-            </li>
-
-            <li class="contact-item">
-              <div class="icon-box">
-                <ion-icon name="logo-linkedin"></ion-icon>
-              </div>
-              <div class="contact-info-text">
-                <p class="contact-title">LinkedIn</p>
-                <a href="https://www.linkedin.com/in/roya-ghavami-adel" class="contact-link" target="_blank">linkedin.com/in/royaghavamiadel</a>
-              </div>
-            </li>
+    <section class="container content-section" id="work" aria-labelledby="work-title">
+      <div class="section-header">
+        <div>
+          <h2 id="work-title">Selected work</h2>
+          <p>From event-driven order integrations to digital wallets and search.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="industry" aria-pressed="false">Industry</button>
+          <button type="button" data-filter="academic" aria-pressed="false">Academic</button>
+        </div>
+      </div>
+      <p class="sr-only" aria-live="polite" data-filter-status></p>
+      <div class="project-grid">
+        <article class="project" data-category="industry">
+          <p class="project-category">TapsiFood</p>
+          <h3>POS Bridge for restaurant orders</h3>
+          <p>Owned the NestJS service that notified Satrap and Ronagh when orders were created or changed status. Worked with backend, frontend, and business teams to align API contracts and order workflows.</p>
+          <ul class="tags" aria-label="Tools and methods">
+            <li>NestJS</li>
+            <li>RabbitMQ</li>
+            <li>gRPC</li>
+            <li>Redis</li>
           </ul>
-        </section>
+        </article>
 
-      </article>
+        <article class="project" data-category="industry">
+          <p class="project-category">TapsiFood</p>
+          <h3>Vendor panel</h3>
+          <p>Helped rewrite the supplier-facing app in Vue 3 and Vue Query. Shipped workflows for discounts, reviews, contracts, and supplies, plus a statically generated landing page.</p>
+          <ul class="tags" aria-label="Tools and methods">
+            <li>Vue 3</li>
+            <li>Vue Query</li>
+            <li>TypeScript</li>
+          </ul>
+        </article>
 
-    </div>
+        <article class="project" data-category="industry">
+          <p class="project-category">Jabama</p>
+          <h3>Accommodation backoffice</h3>
+          <p>Led development of contracts, reservations, and host-management modules for a platform serving more than 2.3 million users. Built real-time support chat and improved host profiles and dashboards.</p>
+          <ul class="tags" aria-label="Tools and methods">
+            <li>TypeScript</li>
+            <li>Tailwind CSS</li>
+            <li>REST APIs</li>
+          </ul>
+        </article>
+
+        <article class="project" data-category="academic">
+          <p class="project-category">Undergraduate thesis</p>
+          <h3>OpenCBDC wallet</h3>
+          <p>Built a non-custodial wallet interface and explored token minting, private-key management, authorization, and passphrase recovery.</p>
+          <ul class="tags" aria-label="Tools and methods">
+            <li>OpenCBDC</li>
+            <li>Wallet design</li>
+          </ul>
+          <a class="text-link" href="https://github.com/royaghavami/opencbdc-ui">View wallet code <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project" data-category="academic">
+          <p class="project-category">Information retrieval</p>
+          <h3>Scientific article search</h3>
+          <p>Built an Elasticsearch index for scientific articles with Boolean filters, TF-IDF scoring, and fuzzy matching. Added semantic retrieval with BERT embeddings and clustered documents using cosine similarity.</p>
+          <ul class="tags" aria-label="Tools and methods">
+            <li>Elasticsearch</li>
+            <li>BERT</li>
+          </ul>
+          <a class="text-link" href="https://github.com/royaghavami/articles-search-engine">View search engine code <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project" data-category="academic">
+          <p class="project-category">Compilers</p>
+          <h3>C-Minus compiler</h3>
+          <p>Implemented a compiler in Python for the C-Minus teaching language.</p>
+          <ul class="tags" aria-label="Tools and methods">
+            <li>Python</li>
+            <li>Language tooling</li>
+          </ul>
+          <a class="text-link" href="https://github.com/royaghavami/C-minus-Compiler">View compiler code <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-band" id="research" aria-labelledby="research-title">
+      <div class="container content-section detail-layout">
+        <div class="section-heading">
+          <h2 id="research-title">Research</h2>
+          <p>My thesis explored how a digital currency wallet can put users in control of their keys while giving them a way to recover access.</p>
+        </div>
+
+        <div class="research-list">
+          <article class="record">
+            <p class="record-meta">Sharif University of Technology <span aria-hidden="true">/</span> 2023–2024</p>
+            <h3>Design and implementation of an OpenCBDC wallet</h3>
+            <p>Designed and built a non-custodial wallet interface for OpenCBDC. Prototyped token minting, private-key generation, user authorization, and passphrase recovery. The work brought together secure interface design and questions of throughput, latency, and resilience.</p>
+            <a class="research-link" href="https://github.com/royaghavami/opencbdc-ui">View the thesis code <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="record">
+            <p class="record-meta">Self-directed research <span aria-hidden="true">/</span> 2024</p>
+            <h3>Memory management in infinite-scroll applications</h3>
+            <p>Investigated memory management as applications load more content during scrolling.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container content-section" id="background" aria-labelledby="background-title">
+      <div class="section-header">
+        <h2 id="background-title">Background</h2>
+      </div>
+      <div class="background-grid">
+        <div class="background-panel">
+          <h3>Education</h3>
+          <article class="record">
+            <p class="record-meta">2019–2024</p>
+            <h4>Sharif University of Technology</h4>
+            <p>Bachelor’s degree in Computer Engineering.</p>
+          </article>
+        </div>
+
+        <div class="background-panel">
+          <h3>Teaching</h3>
+          <article class="record">
+            <p class="record-meta">Sharif University of Technology <span aria-hidden="true">/</span> 2023–2024</p>
+            <h4>Teaching Assistant</h4>
+            <p>Helped design and grade assignments, exams, and final projects for Natural Language Processing. Designed coursework and a final project for Database Design and helped design and grade assignments for Numeric Calculations.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="toolkit">
+        <div>
+          <h3>Technical toolkit</h3>
+          <ul class="tags">
+            <li>TypeScript</li>
+            <li>Python</li>
+            <li>Vue 3</li>
+            <li>React</li>
+            <li>Node.js</li>
+            <li>NestJS</li>
+            <li>RabbitMQ</li>
+            <li>Redis</li>
+            <li>MySQL</li>
+            <li>Docker</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Languages</h3>
+          <p>Persian (native) <span aria-hidden="true">/</span> English (TOEFL 92)</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <h2 id="contact-title">Get in touch</h2>
+          <a class="email-link" href="mailto:royaghavamiadel@gmail.com">royaghavamiadel@gmail.com</a>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-secondary" href="https://www.linkedin.com/in/roya-ghavami-adel">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="https://github.com/royaghavami">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- custom js link -->
-  <script src="./assets/js/script.js"></script>
-
-  ionicon link
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  <footer class="container site-footer">
+    <small>Roya Ghavami Adel</small>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
 </body>
 </html>
