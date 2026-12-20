@@ -3,18 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Roya Ghavami Adel’s portfolio in full-stack development, systems integration, and academic software projects.">
+  <meta name="description" content="Roya Ghavami Adel, M.Sc. student in Computer Science at the University of Manitoba, with software engineering experience and research in distributed systems.">
   <meta name="theme-color" content="#0b1020">
-  <title>Roya Ghavami Adel | Software Engineer</title>
+  <title>Roya Ghavami Adel | Computer Science</title>
   <link rel="stylesheet" href="./assets/css/style.css">
-  <script src="./assets/js/script.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Roya Ghavami Adel, home"><span aria-hidden="true">[</span> RGA <span aria-hidden="true">]</span></a>
       <nav aria-label="Main navigation">
         <a href="#work">Work</a>
         <a href="#research">Research</a>
@@ -29,13 +27,12 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-layout">
         <div class="hero-copy">
-          <p class="eyebrow">Full-stack software engineer</p>
           <h1 id="hero-title">Roya Ghavami Adel</h1>
-          <p class="hero-lead">I build software that keeps orders, reservations, and the teams behind them moving.</p>
-          <p class="hero-description">At TapsiFood, I owned the service that sent order updates to restaurant systems. At Jabama, I led development of tools for reservations, contracts, and hosts. For my thesis at Sharif, I built an OpenCBDC wallet to explore how users can manage their own keys and recover access.</p>
+          <p class="hero-lead">M.Sc. student in Computer Science at the University of Manitoba</p>
+          <p class="hero-description">I have three years of professional experience in software engineering and earned my bachelor’s degree in Computer Engineering from Sharif University of Technology. I am currently pursuing my master’s degree at the University of Manitoba.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore industry work <span aria-hidden="true">↓</span></a>
-            <a class="button button-secondary" href="#research">Explore academic work <span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="#work">Work experience <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#research">Research <span aria-hidden="true">↓</span></a>
           </div>
         </div>
 
@@ -44,8 +41,8 @@
             <img src="./assets/images/roya-ghavami-portrait2.png" alt="Portrait of Roya Ghavami Adel" width="960" height="960" fetchpriority="high">
           </div>
           <figcaption>
-            <span class="profile-degree">Computer Engineering</span>
-            <span>Sharif University of Technology <span aria-hidden="true">/</span> 2024</span>
+            <span class="profile-degree">M.Sc. in Computer Science</span>
+            <span>University of Manitoba <span aria-hidden="true">/</span> In progress</span>
           </figcaption>
         </figure>
       </div>
@@ -53,17 +50,8 @@
 
     <section class="container content-section" id="work" aria-labelledby="work-title">
       <div class="section-header">
-        <div>
-          <h2 id="work-title">Selected work</h2>
-          <p>From event-driven order integrations to digital wallets and search.</p>
-        </div>
-        <div class="filters" role="group" aria-label="Filter projects" hidden>
-          <button type="button" data-filter="all" aria-pressed="true">All</button>
-          <button type="button" data-filter="industry" aria-pressed="false">Industry</button>
-          <button type="button" data-filter="academic" aria-pressed="false">Academic</button>
-        </div>
+        <h2 id="work-title">Work Experience</h2>
       </div>
-      <p class="sr-only" aria-live="polite" data-filter-status></p>
       <div class="project-grid">
         <article class="project" data-category="industry">
           <p class="project-category">TapsiFood</p>
@@ -98,7 +86,40 @@
             <li>REST APIs</li>
           </ul>
         </article>
+      </div>
+    </section>
 
+    <section class="section-band" id="research" aria-labelledby="research-title">
+      <div class="container content-section detail-layout">
+        <div class="section-heading">
+          <h2 id="research-title">Research</h2>
+        </div>
+
+        <div class="research-list">
+          <article class="record">
+            <p class="record-meta">NOMS 2027 <span aria-hidden="true">/</span> Submitted, awaiting decision</p>
+            <h3>Host-Based Packet Spraying for Distributed AI Training: A Component-Level Performance Analysis</h3>
+          </article>
+          <article class="record">
+            <p class="record-meta">Sharif University of Technology <span aria-hidden="true">/</span> 2023–2024</p>
+            <h3>Design and implementation of an OpenCBDC wallet</h3>
+            <p>Designed and built a non-custodial wallet interface for OpenCBDC. Prototyped token minting, private-key generation, user authorization, and passphrase recovery. The work brought together secure interface design and questions of throughput, latency, and resilience.</p>
+            <a class="research-link" href="https://github.com/royaghavami/opencbdc-ui">View the thesis code <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="record">
+            <p class="record-meta">Self-directed research <span aria-hidden="true">/</span> 2024</p>
+            <h3>Memory management in infinite-scroll applications</h3>
+            <p>Investigated memory management as applications load more content during scrolling.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container content-section" id="academic-projects" aria-labelledby="academic-projects-title">
+      <div class="section-header">
+        <h2 id="academic-projects-title">Academic Projects</h2>
+      </div>
+      <div class="project-grid">
         <article class="project" data-category="academic">
           <p class="project-category">Undergraduate thesis</p>
           <h3>OpenCBDC wallet</h3>
@@ -134,29 +155,6 @@
       </div>
     </section>
 
-    <section class="section-band" id="research" aria-labelledby="research-title">
-      <div class="container content-section detail-layout">
-        <div class="section-heading">
-          <h2 id="research-title">Research</h2>
-          <p>My thesis explored how a digital currency wallet can put users in control of their keys while giving them a way to recover access.</p>
-        </div>
-
-        <div class="research-list">
-          <article class="record">
-            <p class="record-meta">Sharif University of Technology <span aria-hidden="true">/</span> 2023–2024</p>
-            <h3>Design and implementation of an OpenCBDC wallet</h3>
-            <p>Designed and built a non-custodial wallet interface for OpenCBDC. Prototyped token minting, private-key generation, user authorization, and passphrase recovery. The work brought together secure interface design and questions of throughput, latency, and resilience.</p>
-            <a class="research-link" href="https://github.com/royaghavami/opencbdc-ui">View the thesis code <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="record">
-            <p class="record-meta">Self-directed research <span aria-hidden="true">/</span> 2024</p>
-            <h3>Memory management in infinite-scroll applications</h3>
-            <p>Investigated memory management as applications load more content during scrolling.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="container content-section" id="background" aria-labelledby="background-title">
       <div class="section-header">
         <h2 id="background-title">Background</h2>
@@ -164,6 +162,11 @@
       <div class="background-grid">
         <div class="background-panel">
           <h3>Education</h3>
+          <article class="record">
+            <p class="record-meta">In progress</p>
+            <h4>University of Manitoba</h4>
+            <p>M.Sc. in Computer Science.</p>
+          </article>
           <article class="record">
             <p class="record-meta">2019–2024</p>
             <h4>Sharif University of Technology</h4>
@@ -176,7 +179,7 @@
           <article class="record">
             <p class="record-meta">Sharif University of Technology <span aria-hidden="true">/</span> 2023–2024</p>
             <h4>Teaching Assistant</h4>
-            <p>Helped design and grade assignments, exams, and final projects for Natural Language Processing. Designed coursework and a final project for Database Design and helped design and grade assignments for Numeric Calculations.</p>
+            <p>Designed coursework and assisted with assessment in Natural Language Processing, Database Design, and Numeric Calculations.</p>
           </article>
         </div>
       </div>
